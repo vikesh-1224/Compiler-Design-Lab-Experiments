@@ -1,0 +1,12 @@
+$ flex cal.l
+$ bison -d cal.y
+$ gcc lex.yy.c cal.tab.c -o cal -lfl
+
+$ ./cal
+
+Enter expressions:
+10+5
+Result = 15
+
+10*2
+Result = 20

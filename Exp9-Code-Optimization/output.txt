@@ -1,0 +1,11 @@
+a = 10 + 20
+b = x + 0
+c = y * 1
+
+Enter the expression:
+a = 10 + 20
+a = 30
+b = x + 0
+b = x
+c = y * 1
+c = y
